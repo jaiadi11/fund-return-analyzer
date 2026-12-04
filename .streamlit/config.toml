@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#0d9488" # Teal accent
+backgroundColor = "#0b1329" # Deep navy dark background
+secondaryBackgroundColor = "#152238" # Slate dark cards/sidebar
+textColor = "#f1f5f9" # High-contrast slate light text
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
